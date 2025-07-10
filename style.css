@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(165, 16, 85);
+}
+#myID{
+    display: block;
+    text-align: center;
+    font-size: 8em;
+    font-family: Helvetica;
+    color: #8c3bce;
+}
+.main{
+    text-align: center;
+}
+#myUP, #myReset, #myDown {
+    font-size: 20px;
+    padding: 10px 20px;
+    background-color: rgb(218, 30, 218);
+    border-radius: 4px;
+    transition: background-color 0.25s;
+    cursor: pointer;
+}
+
+.flex_M{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#sym{
+     width: 20px;
+    height: 20px;
+}
